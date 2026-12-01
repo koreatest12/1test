@@ -1,6 +1,6 @@
 {
   "rule_id": "RULE-288",
-  "target_ip": "192.168.20.253",
+  "target_ip": "192.168.196.74",
   "action": "DENY",
   "generated_by": "offline_mock_agent",
   "engine_version": "2.0.1"
